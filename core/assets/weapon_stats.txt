@@ -1,0 +1,95 @@
+01B42DD9		5.4		4.5			
+0208AC5F							
+027DF103							
+13A8DC79	8.0	6.5	4.5	7.5	5	6.5mm	
+1CDD313E	6.2	5.0	5.8	6.2	30	5.56×45mm	3-Round Burst
+1D1EABBB							
+1F1A340C							
+1FEF3CBD	4.5	9.6	3.0	8.0	1	66mm Rocket	Single Shot
+218CBD7D	3.9	7.4	6.5	2.0		12-Gauge	Semi-Auto
+241C85A2	3.2	4.2	7.5	3.5	20	9mm	Full Auto
+25DCBACC							
+25EAE03C							
+298D4E30	6.0	5.0	5.8	6.2	30	5.56×45mm	Full Auto
+29E48687							
+29EB8AE0	4.0	7.0	7.8	5.0	7	.50 Magnum	Semi-Auto
+2B14D923							
+2E40179C	4.5	7.4	5.8	2.5	5	12-Gauge	Semi-Auto
+2F824957		8.0			10	.338 Magnum	
+300AEA9F							
+304358ED							
+362C337E	5.2	4.2	8.4	4.4	15	9mm	Semi-Auto
+3A7F4DE1	4.1	8.0	5.0	2.5	2	12-Gauge	
+3B209582	4.2	4.2	6.9	4.0	30	9mm	3-Round Burst
+3BB4EDF6							
+3DB03763		6.8			5	7.62×51mm	
+3DEF9F33							
+40C2BFB8	3.8	2.2	9.0	4.5	5	.38 Special	Semi-Auto
+42A2194A	4.5	4.2			15	9mm	Full Auto
+48281305							
+4969611C							
+517AB3F0							
+5694B416	8.0	1.5	5.8	7.0	20	.22 LR	Semi-Auto
+573FE73A							
+5875B5DC	4.2	4.0	8.5	3.8	12	9mm	Semi-Auto
+58A6DAA2	3.2	4.0	8.0	4.2		9mm	Full Auto
+5DD5E66D	5.2	5.4	5.2	6.5			
+5EA6E528	3.8	4.2	6.5	4.0	20	9mm	Full Auto
+62315124	4.5	7.2	5.1	2.5	8		
+63701876	4.8	5.5	8.0	4.6	8	.45 Cal	Semi-Auto
+63900E61							
+665A20B5							
+6B992EEE							
+6D3C24F6							
+6EE185AC	4.1	8.0	5.0	2.5	2	12-Gauge	
+7115D13A							
+73C0E6BD	3.8	7.5	6.2	2.0	5	12-Gauge	
+74FBF8D2							
+77080F3E	7.5	5.8	5.2	7.2	20	5.56×45mm	Semi-Auto
+78F78BAD	4.8	4.2	6.6	4.2	30	5.7×28mm	Full Auto
+796A1F2A							
+7B806ACE							
+817F229B	3.8	4.2	7.8	3.5	10	9mm	Full Auto
+82ACE2D4							
+8A47693C	4.2	7.7	4.0	2.5	7		
+8D6185FC							
+92B24A47							
+9A605B86	5.0	9.2	6.0	4.0	1	40mm Grenade	Single Shot
+9B1C613C							
+9B877501	5.0	4.2	6.7	4.5	12	9mm	Full Auto
+9BFBEA47							
+9C7767FE							
+9FCAD864	4.2	4.0	8.2	4.2	17	9mm	Semi-Auto
+A0F6D6A7	3.0	2.8	9.0	3.0	8	.380 Cal	Semi-Auto
+A120AF7B							
+A17B7528							
+A2FB1CAE					1000		
+A4C51AAE	4.2	7.4	5.3	2.5	7	12-Gauge	Semi-Auto
+A6023444							
+A856495A							
+A96D4140							
+B0942FB7	5.0	2.5	8.6	4.5	6	.38 Special	Semi-Auto
+B371B958	6.2	5.0	6.2	5.6			
+BB98E9A9							
+C24E18BF							
+C35C9BF1							
+CCCA787D							
+CECD88AB					1		Single Shot
+CF339C0D	9.5	6.2	4.1	7.5			
+D17E2826							
+D1882243	3.0	6.5	3.2	6.2	100	5.56×45mm	Full Auto
+D20C3144	5.0	5.8	5.3	6.9	20	7.62×51mm	Full Auto
+D39BACD9							
+DD26FA33	3.6	8.0	6.4	2.0		12-Gauge	
+E685E32F	7.8	4.8	5.6	7.0	17	9mm	Semi-Auto
+E9578D10							
+EBA4BBDE							
+EC26DA4A							
+ED6E6008							
+EDDA1BF8	5.0	4.2	6.9	4.0		9mm	Full Auto
+F238661C	4.2	7.5	5.6	2.5	5	12-Gauge	
+F2FB85F4	2.8	6.8	2.8	6.5	100	7.62×51mm	Full Auto
+F591E1D5					12		Single Shot
+F59F9D17							
+F6A49C8C	3.6	8.0	6.4	2.0		12-Gauge	
+F6F083A9	7.0	8.5	3.5	7.5	5	.50 BFG	Semi-Auto

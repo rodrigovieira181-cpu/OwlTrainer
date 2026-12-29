@@ -1,0 +1,328 @@
+# mktrainervi-vehicles-cache v1 known=381 file=0
+98616824b640027a	4.67	0	14	Bugatti Divo
+a7f6af9f0637077c	4.67	0	26	Ferrari '95 F512 M
+e2db600c92ac9f01	4.93	0	47	Italdesign Zerouno
+541613f9417c82ba	4.70	0	28	Lamborghini '96 Diablo
+b6d4dcd1e5accbe0	4.94	0	255	Lamborghini Aventador
+c5dfeb180225a12a	4.54	0	33	Lamborghini Huracán
+9132b1fa6b156c7c	5.12	0	3	McLaren Senna
+53a3f4ae497e0c3b	4.61	0	48	Pininfarina Battista
+da58f0e6efc40711	5.08	1	255	Audi RS 7
+23c17ee8ed35894a	4.86	1	255	Audi S5 Coupe
+d97cb42a0c5cc67d	5.14	1	255	Bentley Continental GT
+4956e53afb9ae09a	4.48	1	255	BMW '85 3 Series
+321b763d05866bad	4.63	1	15	BMW M2
+fd47a5ec186f2e11	5.16	1	44	Cadillac CTS-V
+d71b36a1bd18a62c	4.76	1	28	Chevrolet '64 Corvette Sting Ray
+eaaf21f38026627d	4.67	1	27	Chevrolet Corvette C7
+96f79e5e3405b7e9	4.83	1	29	Chevrolet Corvette C8
+4a107770fe63d53a	5.14	1	61	Dodge '07 Charger
+4892be1f9e76de37	4.91	1	24	Dodge Viper SRT
+ab50f48174204e80	4.77	1	26	Ferrari F12berlinetta
+fc18ef4cce88602d	4.96	1	2	Ferrari SF90 Stradale
+370be17e0b6b7ed5	4.86	1	255	Honda Civic Type R
+d8ad81c94214c243	4.75	1	255	Infiniti G35
+910b1f8191b0be04	5.12	1	42	Jaguar XE SV Project 8
+4d7d198c1208432d	4.17	1	255	Kellison J4
+17e47fd641c94862	4.63	1	20	Lexus IS 300
+cad62db35e82d608	4.87	1	16	Lexus RC F
+ab82b7e169e2278e	4.55	1	255	Mitsubishi '97 Eclipse GSX
+f213540d1a44a7f7	4.72	1	58	Mitsubishi Eclipse
+d3a19cece719c563	4.68	1	5	Nissan '90 Skyline GT-R
+d13c87879edbae35	4.52	1	255	Porsche '88 911
+45f41128d3e3cce2	4.53	1	14	Porsche 718 Cayman
+f061c09618df81f2	4.65	1	255	Porsche 911
+e37cf089bdafe9f0	4.90	1	40	Porsche Taycan
+7bc49229355a3150	4.33	1	255	Shelby '64 Cobra
+f2126b1fe8e6e83c	5.10	1	41	Tesla Model S
+4c4015feb328af2c	4.32	1	46	Toyota '85 Corolla AE86
+a6476a758597b199	5.17	2	255	AMC '72 Javelin
+5e9e7a5f19dc7a1a	5.42	2	20	Buick '65 Riviera
+3ff96578a9e94cce	5.72	2	37	Cadillac '77 Eldorado
+b9b9435df4f32ce5	4.81	2	255	Chevrolet '55 3100
+3a3b70bc9faedee9	4.98	2	32	Chevrolet '67 C10
+3d45e1e69ec09232	5.28	2	29	Chevrolet '72 Chevelle
+0bf60e4074345147	5.21	2	26	Chevrolet '72 El Camino
+4d2a4f546914f0a4	4.98	2	30	Chevrolet '74 Nova
+606b327520962239	5.03	2	255	Chevrolet '78 Malibu
+263bed25be0a4afa	5.51	2	255	Chevrolet '80 Impala
+a8f68ce7e46e0d83	5.53	2	255	Chevrolet '95 Impala SS
+30034415462a23e1	5.00	2	255	Chevrolet Camaro SS Convertible
+006fb8715d528cae	5.22	2	255	Dodge '19 Charger Hellcat
+89a0fb6c8537830e	5.03	2	255	Dodge '70 Challenger
+1e4c5b339626c217	5.24	2	4	Dodge Challenger Hellcat
+2f81c06cc0a606b0	4.44	2	34	Ford '32 Model B
+e5735c4129014981	5.27	2	255	Ford '55 Fairlane
+c5101d817a676095	4.93	2	255	Ford '56 F-100
+5c47104599aa0b25	4.86	2	255	Ford '65 Mustang
+10b562dec1e138aa	5.03	2	255	Ford '67 Mustang Buggy
+65a46d35b8a9cfad	5.41	2	255	Ford '70 Ranchero
+01a1ae9ab2380f78	5.09	2	5	Ford Mustang GT
+72d7bf7ed381ca0c	5.00	2	255	Ford Mustang GT 5.0
+c9b18cf6b7ccf553	4.71	2	7	Ford Mustang GT SN95
+6b51dde796318472	5.66	2	21	Lincoln '65 Continental
+d15b07ba93b816bd	5.35	2	255	Mercury '50 Eight
+72439f02ba1a9ac3	5.11	2	255	Mercury '67 Cougar
+48ae8b3ad2bcf538	5.39	2	18	Oldsmobile '68 Cutlass 442
+7d409a35dad5745b	5.18	2	14	Pontiac '77 Firebird Trans Am
+fd7543f31248ca3a	4.97	2	12	Pontiac '82 Firebird
+eebae6ad3830e800	13.25	3	255	Airbus
+36d5b35f2db4decf	12.47	3	255	Airmule
+0af5430c4343839e	16.53	3	255	Blade 500
+964e35f77d2e6f77	11.61	3	7	Buzzard
+7929be798b1d0469	21.02	3	255	Calder
+27169b29eb40b641	25.00	3	28	Cargobob
+785d0aefe4dfabbb	12.01	3	255	Crake
+afbe251620daf34d	14.77	3	34	Dodo
+a44599a225b944ee	10.60	3	37	Duster
+01707a893e970344	15.91	3	255	Duster 2
+743d62fabe07d567	13.23	3	255	Hemming
+719e595bd68e4625	25.00	3	31	Jet
+c4b9356855245200	25.00	3	255	Jet 2
+6c0088be0b1440a1	15.03	3	2	Lazer
+f9c61f0e90752bed	8.15	3	36	Mallard
+67a1cbfe0addfd54	14.80	3	255	Mammatus
+7261f9eaa39b720e	15.60	3	25	Maverick
+e083106878133705	21.59	3	18	Nimbus
+58fc7079f9a30aba	12.46	3	26	Police Maverick
+9b5ffa9d722ef2d7	15.60	3	255	Rhode
+a71a14de62abc578	12.77	3	255	Sea Sparrow
+a12d0adfb58e0bc1	20.60	3	17	Shamal
+59428f74a4ff74e6	11.87	3	255	Shasa
+1b71d2901009eb57	13.00	3	13	SuperVolito
+82db2b6c2c21a79a	13.10	3	11	Swift
+132aa45ae110fedb	15.84	3	255	Torlan
+8be72b3190f3264e	17.86	3	9	Valkyrie
+d1ac77f0e14dbc67	15.46	3	10	Volatus
+a10bb1f7eda7d841	19.85	4	255	216C Streamer
+10880fec5b245c35	6.31	4	255	Airgator
+56a1339ab42cc155	2.97	4	255	Azure
+12ad0beccb5de87c	13.10	4	255	Coast Guard
+eb823ea1daee0460	24.94	4	255	Cretacean
+ca0d7cd291657c2a	7.99	4	8	Dinghy
+14b868d41cbf2b96	25.00	4	255	Fortune
+3b2b126772b99471	2.26	4	255	Inflatable Flamingo
+b65a13c589daa389	1.71	4	255	Inflatable Tow Ring
+590417b30b283c70	3.24	4	255	Kayak
+4788466d317ac90c	8.39	4	255	Lure Predator
+bacefd457e065833	16.59	4	7	Marquis
+32c29d59d28acf7a	10.73	4	255	Nepa
+786497c08fd081f8	25.00	4	255	Pontoon
+00408eadca42bef4	10.31	4	255	Sea Cab
+1d607a69053f1e1d	17.83	4	255	Sea Enchantress
+22e9ae3cd4dc5eff	3.71	4	9	Seashark
+5c11a6e01395a464	3.66	4	255	Sedna
+eed924e131e0f119	10.50	4	255	Speeder 700 GT
+1894b0c683e7e218	9.83	4	5	Squalo
+1064ea864c37f874	7.03	4	255	Swamp
+2d3ad15fd56bcbc0	9.43	4	255	Voyager
+13be53d008ce965f	25.00	4	255	Yakuruna
+64c00b97dcd65192	2.07	5	255	Aphid
+94a0ad092c470c9d	2.49	5	255	Avarus
+c7f646cd87f9a2f4	2.28	5	255	BMW R nineT Racer
+70d54e4d43616bcb	1.65	5	30	BMX
+fda9bea1d416f987	3.08	5	255	Can-Am Outlander
+047f7e807b407545	3.51	5	255	Can-Am Outlaw
+c90b5928e300da7f	1.96	5	31	Cruiser
+475005fa83394e3e	1.57	5	255	Crusher
+736d06980a834213	2.16	5	11	Ducati 1199 Panigale
+303fce14bf767611	2.14	5	255	Ducati Panigale V2
+87b6c9b709dd0b2f	2.20	5	255	Ducati Scrambler
+3e6c5cf47eb6609d	2.18	5	12	Ducati Streetfighter
+a63baa8e11cbbcff	1.50	5	255	DZY 200
+82626dc593d0a997	1.50	5	255	DZY 80
+8ea8fc103c513f9a	1.50	5	255	E-Boost
+80e3e11fe143afd4	2.01	5	255	Erode
+0664e3ecef2012c2	2.16	5	255	Harley-Davidson '72 XR750
+a31effe428b7274c	2.50	5	255	Harley-Davidson Night Rod
+9e726dffc8d22dec	2.57	5	255	Harley-Davidson Road King
+abc6a0af403d7b74	2.37	5	255	Harley-Davidson Street Bob
+c63881012176a9d4	2.22	5	22	Honda '72 XL350
+bbe573f0b7da49a8	2.11	5	9	Honda CBR600RR
+4b82320cc5293143	2.37	5	255	Honda FourTrax
+502184dcceadec47	2.26	5	21	KTM 500 EXC
+51fe21298ab08763	1.92	5	255	Lom Bike
+3cbd42c50f146e14	1.50	5	255	Mobility Scooter
+a4e829b7e368ef47	1.95	5	255	Nimbe
+036fe6fd0a3959a0	2.64	5	255	Pulse Bike
+b8a9409bd69c586c	2.09	5	32	Scorcher
+074c429dde950bc5	2.17	5	255	Suzuki GSX-R1000
+c6886898e7aae4af	1.85	5	255	Tri Bike
+5cc62112f58b4e42	2.08	5	255	Vespa Primavera
+7f6580222551992e	1.50	5	255	Wheelchair
+f72d33977c9e3bbb	1.94	5	255	Yamaha Raptor 700
+10d323d555ac74db	2.35	5	19	Yamaha YZ450F
+4987c27afc041e6d	8.36	6	255	Ambulance 2
+3e44c05a19e2ebbd	7.27	6	3	APC
+813b4b530e463889	8.28	6	255	Brigade
+3b0670bea7102573	7.36	6	25	Chevrolet Ambulance
+9f174535f0776a5b	9.94	6	255	Fire Truck 2
+0bb9fdefc4bde3db	7.40	6	23	Lenco BearCat
+833f7939ecb6a4e3	10.64	6	2	Rhino
+ae4c6db4025ab2fe	3.84	7	255	Bandito
+98df87f7f6f8963d	5.09	7	255	BMW X5
+c82c4abaac7897a2	5.96	7	255	Bombora
+e10ec77986103679	5.46	7	255	Cadillac Escalade
+b74b3dc9ef39491e	4.78	7	255	Chevrolet '81 S-10
+5003005b5d442414	5.95	7	33	Chevrolet '84 Silverado
+fdc2384703533c75	4.78	7	255	Chevrolet '86 K10
+896c98e9e590c2eb	5.46	7	255	Chevrolet Silverado 1500
+1226efafee3cce80	6.09	7	12	Chevrolet Suburban
+eaa63c6e490a96d5	5.85	7	255	Chevrolet Suburban LTZ
+6034e585c058fd02	5.39	7	255	Dodge '95 Ram
+9f29df31fb88898f	5.27	7	255	Dodge '95 Ram 2500
+109c27150483cb0f	5.05	7	255	Dodge Durango
+879e06ecbd2569e2	5.40	7	255	Dodge Durango SRT 392
+afb9906d03f76a66	5.25	7	255	Dodge Grand Caravan
+81bdc927ee9c8d03	5.73	7	32	Dodge Ram
+090032e09079f6fe	6.03	7	255	Dodge Ram 1500
+8f3af4a6d6096ae5	6.70	7	255	Dodge Ram 3500
+fd9fb6022cd2e727	3.99	7	255	Ford '70 Bronco
+272cfea2b47c0a26	5.15	7	255	Ford '70 F-100
+1798b68c10f9c5d6	5.45	7	255	Ford Bronco
+96ced66c211414ed	5.48	7	255	Ford Expedition
+ab8a9425d879b1c4	5.51	7	255	Ford Explorer
+f8725d4d916c3935	5.52	7	255	Ford Explorer Sport Trac
+a50f1e0137dd851f	4.90	7	255	Ford Explorer XLT
+2c53994d504cb073	5.53	7	255	Ford F-150
+72ff33cb56cbafcb	6.43	7	255	Ford F-150 Raptor
+0bc314db3e5ff14f	6.88	7	255	Ford F-250
+5414b212485df7c9	7.00	7	255	Ford F-250 Crew Cab
+218ed6596df2b209	7.02	7	255	Ford Monster Truck
+4f973e5e23201eb3	5.09	7	255	Hummer '92 H1
+aebbe86dff3fac68	4.66	7	255	Jeep '82 CJ-8 Scrambler
+42dc813eb4c33611	5.80	7	27	Jeep Gladiator
+bfb1b6cf400d352a	4.93	7	37	Jeep Wrangler
+a01897a6cc17886a	5.19	7	1	Lamborghini Urus
+0969e976d376e60b	5.71	7	255	Lincoln Navigator
+2e0b7176d1978a5c	4.77	7	14	Mercedes-AMG G 63
+4baa0f622bbab2ad	5.13	7	25	Mercedes-Benz GLS
+fdf0d712cd97f52c	5.11	7	255	Nissan '95 Patrol
+233129ad7f008ccf	4.89	7	3	Porsche Cayenne
+40992ee4e6b8203d	5.23	7	255	Range Rover
+ac66da55bed1eb5f	5.33	7	8	Range Rover Sport
+4f0a932de35a0e73	5.40	7	255	Ridgway
+dfedafe6af0544ca	5.55	7	6	Rolls-Royce Cullinan
+2334ad44ed971ff4	5.81	7	255	Schutzen
+e6d023b848f1a02c	5.00	7	30	Toyota '84 Hilux
+f6a2671db763f034	4.74	7	255	Toyota RAV4
+bcaf15c845737bdd	5.38	7	39	Toyota Sienna
+deac79748cd8cb2c	6.41	7	255	Toyota Tundra
+e1548070616d0eaa	4.13	7	255	Volkswagen '73 Baja Bug
+973e6181f0d879dd	4.64	8	7	Audi S3
+460ae9e4bc7992d1	5.00	8	15	BMW M6
+ebfc100021ce01e2	4.85	8	255	Buick '90 Reatta
+d9b8ece077b55d68	4.97	8	255	Buick '92 Skylark
+b30f87fe30ca5ac0	4.91	8	255	Buick LaCrosse
+e0e74980beb45423	5.88	8	255	Cadillac '59 DeVille
+8db3b5e206eaca67	5.52	8	25	Cadillac '85 Fleetwood
+334a71c4c0f2e29e	5.43	8	24	Cadillac Seville
+d955dff62d34d472	5.26	8	255	Chevrolet '20 Malibu
+b0be6e84d970fc62	5.79	8	255	Chevrolet '71 Caprice
+81c17fd1616d25f4	4.16	8	255	Chevrolet Sonic
+78bde0055076a5de	4.93	8	255	Chrysler '85 Town & Country
+3907b800d6180fb1	5.10	8	255	Chrysler 300C
+f2ae22b4ff884488	4.99	8	255	Dodge Stratus
+72373068d9e0599e	5.47	8	23	Ford '98 Crown Victoria
+bf0a70c52349c98f	5.46	8	255	Ford Crown Victoria
+e72c86983fef4c16	5.33	8	255	Ford Taurus
+2c2aed8cdc208c27	4.64	8	255	Honda '85 CRX
+08b52b6b0c6d8f2c	5.02	8	255	Honda Accord Sport
+f859babfba9680c7	5.21	8	27	Infiniti Q45
+585d8e38d55ed8b4	5.54	8	255	Iota
+6ca96923a869ba29	5.39	8	255	Lincoln '93 Mark VIII
+fc18bb001eeeab2f	4.76	8	255	Mercedes-AMG E 63
+503d4b6178ed53ff	5.47	8	9	Mercedes-AMG E 63 S
+4491dd0c59ff2889	5.04	8	255	Mercury '61 Comet
+e35f4c932b2e9c3f	5.43	8	2	Rolls-Royce Dawn
+096412be222f408b	5.26	8	255	Toyota '98 Aristo
+3e06c57806fdecd2	4.94	8	255	Toyota Camry
+1a57dbc37e9f7092	4.76	8	255	Volkswagen Jetta
+f5ccdb992ca0bfd0	3.07	9	255	Airtug
+36a5593334cf0b3a	9.60	9	255	Bale Trailer
+b1aabbe379e6c06b	7.06	9	7	Benson
+ddef8843112b2f92	9.57	9	255	Biff
+efbde46d13a6e565	6.39	9	255	Boxville
+db4399e43a1c19de	6.61	9	10	Bulldozer
+684a6b97b6b0ac27	12.84	9	255	Bus 2
+04183f18c5bb63b7	13.21	9	255	Bus 2 (Damaged)
+8b94586263ca99c1	12.84	9	255	Bus 2 (Frag)
+7859cdc26928ce2d	2.69	9	18	Caddy
+b961de72c18edf77	2.50	9	255	Caddy 2
+6d2e53bdc0867be1	5.65	9	255	Chevrolet '98 Express
+81641535832fbd74	6.98	9	255	Chevrolet Kodiak
+e8c66ff6f335d9c2	12.84	9	255	Clarion
+49bcb0cd2d5cee43	11.59	9	12	Coach
+f93024c990fa5bee	17.89	9	255	Crane
+253f459366e7dc59	25.00	9	255	Dibnah
+c5d7b9cd1ca9d5de	9.22	9	255	Digger
+14a504b2366c4081	11.20	9	9	Dump
+c5bd523449a93c6f	25.00	9	255	Flatdeck
+21d5061307a28edc	6.30	9	255	Fleetwood '78 Pace Arrow
+071f190f26c024cc	10.45	9	255	Fleetwood '83 Southwind
+2559ba9e0e35b891	10.77	9	255	Fleetwood '95 Bounder
+9694ffec76339500	4.95	9	255	Ford '74 Econoline
+fbe64412fd712ce6	5.70	9	255	Ford E-350
+f1f7ff01f23fe089	5.67	9	255	Ford E-350 Van
+a3ba78a119b73731	7.70	9	255	Ford F-550
+c38702a78b32861b	5.43	9	255	Ford Transit
+72b512241f9bb986	6.01	9	255	Ford Transit
+1e24e10baa8f013a	3.83	9	19	Forklift
+9c1ef98e53d915cf	18.37	9	255	Freight
+9d6ce81487aafe39	16.41	9	255	Freight Car
+64784d26585b4c19	17.28	9	255	Freight Grain
+1d8b67fc5923e749	18.76	9	255	Freight Trailer
+ef09b242b682b9a9	5.28	9	255	Furrow TC2350
+b59ffda014cf5c1a	3.14	9	255	Golf Cart Hotrod
+e629c6719a92536f	6.73	9	255	Grain Trailer
+a2d98d0bff75babb	6.86	9	3	Hauler
+384976e3228fb145	5.25	9	17	John Deere '99 7810
+cece28cc3ed61d3e	7.56	9	255	Mercedes-Benz Sprinter
+fc6d3606fce5c4b4	14.03	9	255	Metro Mule
+0d9ca116d9c1b64a	24.02	9	255	Metro Train 2
+2e5f37f8732e594f	6.61	9	6	Mitsubishi Canter
+f3482f1c2bba4f6f	6.98	9	255	Muck Spreader
+37bbc46694970469	7.56	9	255	Oshkosh HEMTT
+d9dfb2a33dcc6cd0	9.13	9	4	Packer
+efa16c1fc306c197	9.42	9	255	Peterbilt 359
+449a8943a9da8b26	8.71	9	255	Peterbilt 537
+2e6077a8514a5f6c	3.62	9	255	Quad Trailer
+8fdcf2bd589c7ca0	7.81	9	255	Rental Bus
+61e7a0a5901b7f5c	9.11	9	255	Ripley
+a8e5b3b75595f855	9.51	9	255	Rubble
+af87f68524660d3c	6.50	9	255	Skivvy
+87b4c6dc5b0f23ae	8.44	9	255	Sprayer
+93081c85322f5e40	2.41	9	255	Spreader
+bd6121ad56729dc4	7.64	9	8	Stockade
+17cbd2686317a450	9.03	9	255	Taco
+dded95fd84dec483	17.99	9	255	Tanker Car
+fa7e8f53297907dc	7.57	9	255	Tao
+e335f1738a073feb	7.62	9	255	Telehandler
+3f0d910b190db6fc	6.50	9	15	Tow Truck
+812159b63354bdf5	4.37	9	255	Trailer Advert
+95419d130db9cfc8	4.41	9	255	Trailer Baggage 1
+5206c866c9a12887	4.39	9	255	Trailer Baggage 2
+c6046e50d9aab079	4.96	9	255	Trailer Boats 1
+b237161f01b3a9ad	7.34	9	255	Trailer Boats 2
+3d4c96a3b2bd14fe	8.77	9	255	Trailer Boats 3
+5e5e5958d4ad69d2	11.40	9	255	Trailer Boats 4
+e9c20f736c4eca84	12.95	9	255	Trailer Boats 5
+8ab3b730a31fa764	4.22	9	255	Trailer Box
+1ae7fb9402b19c09	7.68	9	255	Trailer Car
+c7d11853c8f8ddbd	7.37	9	255	Trailer Food
+4b07db8965f39ab4	3.35	9	255	Trailer Fuel
+482842f930e9cb85	10.16	9	255	Trailer Generator
+524ee43f28963650	13.42	9	255	Trailer Gooseneck
+db8cb92a4cba3353	5.04	9	255	Trailer Jet Fuel
+590d9a862b150f3b	7.39	9	255	Trailer Livestock
+ddaeb6deb3f0cbda	4.18	9	255	Trailer Motorbike
+7d26acdbd3bcb481	3.87	9	255	Trailer Small
+fd51227d82adb62f	4.07	9	255	Trailer Smoker
+8fff5e427eb5b1ce	5.91	9	255	Trailer Tip
+8970c692a0dae75c	3.65	9	255	Trailer ULD 1
+15a062e3fd993486	4.07	9	255	Trailer ULD 2
+7b4e1d9f1cb85552	5.97	9	255	Trailer Wyman
+fe29572e616c25ad	12.37	9	255	Trailers
+b93e52d4dd9036ff	21.24	9	255	Train
+2b33b0680b745963	25.00	9	255	Train Car 2
+96e180fbd7265f71	5.23	9	255	Youga XL
